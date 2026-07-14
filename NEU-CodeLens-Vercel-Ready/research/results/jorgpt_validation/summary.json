@@ -1,0 +1,84 @@
+{
+  "source": {
+    "name": "JorGPT multilingual human and multi-LLM grading dataset",
+    "doi": "10.5281/zenodo.18981627",
+    "license": "CC BY 4.0",
+    "checksum_md5": "196825ce723a632b1b117efc187b0147"
+  },
+  "scope": {
+    "responses": 3041,
+    "students": 79,
+    "questions": 50,
+    "language": "English"
+  },
+  "metrics": [
+    {
+      "model": "Judge",
+      "n": 3041,
+      "pearson_r": 0.8324259691,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.8307399807,
+      "spearman_p": 0.0,
+      "cohen_kappa_4level": 0.4073509966,
+      "cohen_kappa_exact_grade": 0.1747653792,
+      "mae": 1.2097665242,
+      "rmse": 1.5358684227,
+      "exact_agreement": 0.0588622164,
+      "within_1_point": 0.5133179875,
+      "mean_bias": 0.2604077606,
+      "wilcoxon_p_paired": 0.0,
+      "mann_whitney_p_unpaired": 0.0001211989
+    },
+    {
+      "model": "Gemini",
+      "n": 3041,
+      "pearson_r": 0.8144633022,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.8071154413,
+      "spearman_p": 0.0,
+      "cohen_kappa_4level": 0.4012983492,
+      "cohen_kappa_exact_grade": 0.1900300501,
+      "mae": 1.219664584,
+      "rmse": 1.5696940764,
+      "exact_agreement": 0.0440644525,
+      "within_1_point": 0.4912857613,
+      "mean_bias": 0.060637948,
+      "wilcoxon_p_paired": 0.6281796732,
+      "mann_whitney_p_unpaired": 0.1441329903
+    },
+    {
+      "model": "DeepSeek",
+      "n": 3041,
+      "pearson_r": 0.8125280074,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.8011705965,
+      "spearman_p": 0.0,
+      "cohen_kappa_4level": 0.2498715013,
+      "cohen_kappa_exact_grade": 0.1384087731,
+      "mae": 1.3875041105,
+      "rmse": 1.6892000796,
+      "exact_agreement": 0.0295955278,
+      "within_1_point": 0.4024991779,
+      "mean_bias": -0.5549490299,
+      "wilcoxon_p_paired": 1.694894278e-68,
+      "mann_whitney_p_unpaired": 8.393048919e-33
+    },
+    {
+      "model": "Qwen",
+      "n": 3041,
+      "pearson_r": 0.7850362801,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.7862247122,
+      "spearman_p": 0.0,
+      "cohen_kappa_4level": 0.3317674177,
+      "cohen_kappa_exact_grade": 0.1371598022,
+      "mae": 1.6058204538,
+      "rmse": 2.0983097126,
+      "exact_agreement": 0.0483393621,
+      "within_1_point": 0.4136797106,
+      "mean_bias": 1.2765208813,
+      "wilcoxon_p_paired": 5.333245832e-268,
+      "mann_whitney_p_unpaired": 1.012429345e-98
+    }
+  ]
+}

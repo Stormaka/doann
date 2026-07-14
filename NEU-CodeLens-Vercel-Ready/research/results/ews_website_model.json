@@ -1,0 +1,15 @@
+{
+  "dataset": "CSEDM S19",
+  "samples": 373,
+  "cv_auc_mean": 0.7415622895622895,
+  "cv_auc_std": 0.07213518131729948,
+  "features": [
+    "n_total_events",
+    "n_compile_errors",
+    "n_run_events",
+    "compile_error_rate",
+    "session_count",
+    "unique_problems",
+    "avg_attempts_early"
+  ]
+}
